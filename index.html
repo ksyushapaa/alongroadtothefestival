@@ -1,57 +1,94 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
 <title>Долгая дорога на фестиваль · B1</title>
-<meta name="claude:search" content="Интерактивный текст уровня B1 для изучающих русский язык: рассказ про Рави, Майю и Анну, которые идут пешком на деревенский фестиваль. Слова B1 подчёркнуты, по клику появляется перевод на английский. Внизу рабочий лист с готовыми ответами и дополнительные упражнения. Яркий дизайн.">
+<meta name="claude:search" content="Читаем по-русски, уровень B1 (ТРКИ-I): рассказ про Рави, Майю и Анну, которые идут пешком на деревенский фестиваль. Словарик перед чтением, подчёркнутые слова с переводом, личный словарь ученика, упражнения и итоговая страница. Тема дороги, тропы и музыки.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root{--bg:#fff1b8;--ink:#26104f;--card:#fff;--pink:#ff2d87;--cyan:#00c2e0;--sun:#ffc400;--vio:#7a3cff;--ok:#00b86b;--bad:#ff3b3b;--tip:#26104f;--tipt:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1c0b45;--ink:#fff6dc;--card:#2d1670;--tip:#ffe14d;--tipt:#26104f}}
-:root[data-theme="dark"]{--bg:#1c0b45;--ink:#fff6dc;--card:#2d1670;--tip:#ffe14d;--tipt:#26104f}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
+:root{--bg:#fff3d1;--card:#fffdf4;--ink:#12362a;--forest:#0f9448;--deep:#0b5d33;--sun:#ff7a00;--sky:#14b8f5;--berry:#ff3d7f;--yel:#ffd21f;--tip:#12362a;--tipt:#fff;--navbg:#0b5d33;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07261a;--card:#0f3d2a;--ink:#fff3d1;--forest:#3ddc84;--deep:#3ddc84;--tip:#ffd21f;--tipt:#12362a;--navbg:#04170f}}
+:root[data-theme="dark"]{--bg:#07261a;--card:#0f3d2a;--ink:#fff3d1;--forest:#3ddc84;--deep:#3ddc84;--tip:#ffd21f;--tipt:#12362a;--navbg:#04170f}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "Trebuchet MS","Segoe UI",Verdana,sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:16px}
-header{background:linear-gradient(120deg,var(--pink),var(--sun) 55%,var(--cyan));border-radius:28px;padding:28px 22px;color:#26104f;text-align:center;box-shadow:0 8px 0 var(--vio)}
-header .e{font-size:44px;letter-spacing:6px}
-h1{margin:6px 0;font:900 clamp(28px,7vw,44px)/1.1 "Arial Black",Impact,sans-serif}
-header p{margin:0;font-weight:700}
-.badge{display:inline-block;background:#26104f;color:#ffe14d;border-radius:99px;padding:2px 14px;font-weight:800;margin-top:10px}
-section{background:var(--card);border-radius:24px;padding:20px;margin:22px 0;border:4px solid var(--vio)}
-section.t{border-color:var(--pink)}
-h2{margin:0 0 12px;font:900 26px/1.2 "Arial Black",Impact,sans-serif;color:var(--vio)}
-h3{margin:18px 0 8px;font-size:21px;color:var(--pink)}
-.hint{background:var(--sun);color:#26104f;border-radius:14px;padding:8px 14px;font-weight:700;margin:0 0 14px}
-.w{text-decoration:underline wavy var(--pink) 2px;text-underline-offset:5px;cursor:pointer;border-radius:6px}
-.w:hover{background:var(--sun);color:#26104f}
-#tip{position:absolute;z-index:9;background:var(--tip);color:var(--tipt);padding:8px 14px;border-radius:12px;font-weight:700;font-size:17px;box-shadow:0 4px 0 var(--pink);max-width:260px}
-#tip[hidden]{display:none}
-.m{display:grid;grid-template-columns:auto 1fr;gap:6px 12px}
-.m div{padding:6px 10px;border-radius:10px;background:color-mix(in srgb,var(--cyan) 22%,transparent)}
-.m b{color:var(--vio)}
-.m .r{background:color-mix(in srgb,var(--ok) 25%,transparent)}
-.ans{border-left:8px solid var(--ok);background:color-mix(in srgb,var(--ok) 18%,transparent);padding:8px 14px;border-radius:0 12px 12px 0;margin:6px 0 14px;font-weight:700}
+body{margin:0;color:var(--ink);font:18px/1.65 "Trebuchet MS","Segoe UI",Verdana,sans-serif;background:var(--bg) repeating-radial-gradient(circle at 15% 8%,transparent 0 46px,color-mix(in srgb,var(--forest) 13%,transparent) 47px 49px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--navbg)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:flex;gap:6px;align-items:center;overflow-x:auto;background:var(--navbg);padding:10px 12px}
+nav a{color:#fff;font-weight:800;text-decoration:none;white-space:nowrap;padding:6px 12px;border-radius:99px}
+nav a:hover{background:var(--sun)}
+.lv,.lvl{background:var(--yel);color:#12362a;font-weight:900;border-radius:99px;padding:3px 14px;white-space:nowrap}
+.lv{margin-left:auto}
+.wrap{max-width:780px;margin:0 auto;padding:16px}
+.hero{border-radius:30px;overflow:hidden;background:linear-gradient(180deg,#ffe066,#ff9a3c 55%,#ff5e7e);color:#12362a;padding:24px 20px 0;text-align:center;box-shadow:0 8px 0 var(--deep)}
+.lvl{display:inline-block;background:#12362a;color:var(--yel);font-size:19px}
+.hero small{display:block;font-weight:800;margin-top:10px}
+h1{margin:6px 0;font:900 clamp(30px,7.5vw,46px)/1.1 "Arial Black",Impact,sans-serif}
+.hero p{margin:6px 0;font-weight:700}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:14px 0}
+.st div{background:rgba(255,255,255,.88);border-radius:16px;padding:8px;font-weight:700;font-size:15px}
+.st b{display:block;font-size:28px;color:var(--berry);line-height:1.1}
+.hero svg{display:block;width:calc(100% + 40px);margin:0 -20px;height:90px}
+section.card{background:var(--card);border-radius:26px;padding:22px;margin:34px 0;border:3px solid var(--deep);box-shadow:0 8px 0 var(--deep)}
+h2{margin:0 0 12px;font:900 27px/1.2 "Arial Black",Impact,sans-serif}
+.n{display:inline-block;background:var(--sun);color:#fff;border-radius:99px;padding:0 14px;margin-right:10px;font-size:20px}
+h3{margin:20px 0 8px;font-size:21px;color:var(--berry)}
+.hint{background:var(--yel);color:#12362a;border-radius:14px;padding:8px 14px;font-weight:700;margin:0 0 14px}
+.story{border-left:6px dashed var(--sun);padding-left:16px;font-size:20px;line-height:1.85}
+.w{text-decoration:underline wavy var(--berry) 2px;text-underline-offset:5px;cursor:pointer;border-radius:6px}
+.w:hover{background:var(--yel);color:#12362a}
+#tip{position:absolute;z-index:20;background:var(--tip);color:var(--tipt);padding:8px 14px;border-radius:12px;font-weight:700;font-size:17px;box-shadow:0 4px 0 var(--sun);max-width:260px}
+#tip[hidden],#stamp[hidden]{display:none}
+#tip button{margin-top:6px;font:inherit;font-weight:800;border:0;border-radius:99px;padding:4px 12px;background:var(--sun);color:#fff;cursor:pointer}
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.gc{display:flex;align-items:center;gap:8px;background:color-mix(in srgb,var(--sky) 22%,transparent);border-radius:14px;padding:8px 10px}
+.gc b{color:var(--forest)}.gc span{flex:1;font-size:16px}
+.gc button{border:0;border-radius:50%;width:32px;height:32px;background:var(--sun);color:#fff;font-weight:900;cursor:pointer}
+.add{display:flex;flex-wrap:wrap;gap:8px}
+input{font:inherit;padding:7px 12px;border:3px solid var(--deep);border-radius:12px;background:var(--card);color:var(--ink);flex:1;min-width:140px}
+#dl{list-style:none;padding:0}
+#dl li{display:flex;align-items:center;gap:6px;background:color-mix(in srgb,var(--yel) 35%,transparent);border-radius:12px;padding:6px 12px;margin:6px 0}
+#dl li button{margin-left:auto;border:0;background:var(--berry);color:#fff;border-radius:50%;width:28px;height:28px;font-weight:900;cursor:pointer}
+#dl .em{background:none;font-style:italic}
+.o button,.ghost,.dn,#na{font:inherit;font-weight:800;padding:7px 18px;border:3px solid var(--deep);border-radius:99px;background:var(--card);color:var(--ink);cursor:pointer;margin:6px 8px 0 0}
+.o button:hover,.ghost:hover,.dn:hover,#na:hover{background:var(--yel);color:#12362a}
+.o button.ok,.dn.on{background:var(--forest);border-color:var(--forest);color:#fff}
+.o button.no{background:var(--berry);border-color:var(--berry);color:#fff}
+#go{background:var(--sun);border-color:var(--sun);color:#fff;font-size:19px}
 .q{margin:14px 0}
-.o button{font:inherit;font-weight:700;margin:6px 8px 0 0;padding:6px 16px;border:3px solid var(--vio);border-radius:99px;background:var(--card);color:var(--ink);cursor:pointer}
-.o button:hover{background:var(--sun);color:#26104f}
-.o button.ok{background:var(--ok);border-color:var(--ok);color:#fff}
-.o button.no{background:var(--bad);border-color:var(--bad);color:#fff}
-details{background:color-mix(in srgb,var(--sun) 30%,transparent);border-radius:14px;padding:10px 14px;margin:10px 0}
+.m{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:center}
+.m div{padding:4px 8px}
+select{font:inherit;font-weight:700;padding:6px 10px;border:3px solid var(--deep);border-radius:12px;background:var(--card);color:var(--ink);max-width:100%;width:100%}
+select.ok{background:var(--forest);border-color:var(--forest);color:#fff}select.no{background:var(--berry);border-color:var(--berry);color:#fff}select:disabled{opacity:1}
+details{background:color-mix(in srgb,var(--yel) 30%,transparent);border-radius:14px;padding:10px 14px;margin:10px 0}
 summary{font-weight:800;cursor:pointer}
-details p{margin:8px 0 0;color:var(--ok);font-weight:700}
-:focus-visible{outline:4px solid var(--cyan);outline-offset:2px}
-select{font:inherit;font-weight:700;padding:6px 10px;border:3px solid var(--vio);border-radius:12px;background:var(--card);color:var(--ink);max-width:100%;width:100%}
-select.ok{background:var(--ok);border-color:var(--ok);color:#fff}select.no{background:var(--bad);border-color:var(--bad);color:#fff}select:disabled{opacity:1}
-.big{font:900 48px/1.1 "Arial Black",Impact,sans-serif;color:var(--pink);margin:10px 0}
+details p{margin:8px 0 0;color:var(--forest);font-weight:700}
+.ans{border-left:8px solid var(--forest);background:color-mix(in srgb,var(--forest) 18%,transparent);padding:8px 14px;border-radius:0 12px 12px 0;margin:8px 0;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.chip{border:3px solid var(--deep);border-radius:99px;padding:2px 14px;font-weight:800}
+.chip.on{background:var(--forest);border-color:var(--forest);color:#fff}
+.big{font:900 48px/1.1 "Arial Black",Impact,sans-serif;color:var(--berry);margin:10px 0}
 .row{display:flex;justify-content:space-between;font-weight:800;margin-top:12px}
-.bar{height:14px;border-radius:99px;background:color-mix(in srgb,var(--vio) 25%,transparent);overflow:hidden}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pink),var(--sun));border-radius:99px}
-#out li{margin:6px 0}#out ul{padding-left:20px}#go{font-size:20px;background:var(--pink);border-color:var(--pink);color:#fff}
+.bar{height:14px;border-radius:99px;background:color-mix(in srgb,var(--deep) 25%,transparent);overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--berry),var(--sun),var(--yel));border-radius:99px}
+#out li{margin:6px 0}#out ul{padding-left:20px}
+#stamp{margin:18px 0;padding:16px;border:5px double var(--berry);color:var(--berry);border-radius:18px;transform:rotate(-2deg);font:900 28px/1.2 "Arial Black",Impact,sans-serif;text-align:center}
+#stamp small{display:block;margin-top:6px;font:700 16px/1.4 "Trebuchet MS",sans-serif;color:var(--ink)}
+footer{text-align:center;font-weight:800;padding:10px 0 24px}
+:focus-visible{outline:4px solid var(--sky);outline-offset:2px}
 </style></head>
-<body><div class="wrap">
-<header><div class="e">🎻🥾⛰️</div><h1>Долгая дорога на фестиваль</h1><p>Читай и учи новые слова</p><span class="badge">B1 · ~2 мин</span></header>
+<body>
+<nav><a href="#pre">Словарик</a><a href="#text">Текст</a><a href="#vocab">Мой словарь</a><a href="#ex">Упражнения</a><a href="#final">Итог</a><span class="lv">B1</span></nav>
+<div class="wrap">
+<div class="hero"><span class="lvl">Уровень B1 · ТРКИ-I</span><small>Глава 1 · Деревенский фестиваль</small>
+<h1>Долгая дорога на фестиваль</h1>
+<p>Что делать, если автобуса нет, а выступление в четыре? Почему бумажная карта оказалась лучше телефона? И кто такая Анна?</p>
+<div class="st"><div><b>B1</b>уровень</div><div><b id="sw">0</b>слов B1 в тексте</div><div><b>6</b>упражнений</div><div><b>~2</b>минуты чтения</div></div>
+<svg viewBox="0 0 800 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 90V45Q120 0 260 38T520 30T800 12V90Z" fill="#0f9448"/><path d="M0 90V68Q200 30 400 62T800 46V90Z" fill="#0b5d33"/><path d="M60 82Q250 50 420 74T740 56" stroke="#ffd21f" stroke-width="4" stroke-dasharray="2 10" fill="none" stroke-linecap="round"/></svg></div>
 
-<section class="t"><h2>Текст</h2>
-<p class="hint">Нажми на подчёркнутое слово — появится перевод на английский.</p>
+<section id="pre" class="card"><h2><span class="n">I</span>Словарик перед чтением</h2>
+<p class="hint">Познакомься со словами заранее. Нажми «＋», чтобы добавить слово в свой словарь.</p><div id="gl"></div></section>
+
+<section id="text" class="card"><h2><span class="n">II</span>Текст для чтения</h2>
+<p class="hint">Нажми на подчёркнутое слово — появится перевод. Нажми «＋ В словарь», чтобы сохранить его.</p>
+<div class="story">
 <p>Когда Рави добрался до остановки, на стекле уже висело <u class="w" data-en="announcement, notice">объявление</u>. Дорогу в Эшкомб закрыли на <u class="w" data-en="repair, roadworks">ремонт</u>. Дневного автобуса на деревенский музыкальный фестиваль не будет.</p>
 <p>Он обещал сыграть на скрипке в четыре. Подруга Майя ехала с ним фотографировать, а на такси у обоих почти не осталось денег.</p>
 <p>— Можно пешком, — предложила Майя и нашла деревню на карте в телефоне.</p>
@@ -66,9 +103,17 @@ select.ok{background:var(--ok);border-color:var(--ok);color:#fff}select.no{backg
 <p>Когда вдали <u class="w" data-en="began to sound">зазвучал</u> фестиваль, Рави уже думал не только о своём месте на сцене. Он спросил Анну, не хочет ли она спеть вместе. Она сразу <u class="w" data-en="refused">отказалась</u>, но до площади ещё дважды <u class="w" data-en="changed her mind">передумала</u>.</p>
 <p>Организатор дал им время ближе к концу программы. Анна стояла возле Рави и держала Майин листок со словами песни. Её руки чуть <u class="w" data-en="trembled, shook">дрожали</u>. Когда зрители запели вместе с ней, голос <u class="w" data-en="grew stronger">окреп</u>.</p>
 <p>Потом Рави <u class="w" data-en="unusually, exceptionally">необычайно</u> внимательно проверил <u class="w" data-en="schedule, timetable">расписание</u> обратного автобуса. Он радовался лёгкой дороге домой. И не меньше радовался, что по дороге сюда всё пошло не по плану.</p>
-</section>
+</div></section>
 
-<section><h2>Рабочий лист · Глава 1</h2>
+<section id="vocab" class="card"><h2><span class="n">III</span>Мой словарь</h2>
+<p class="hint">Здесь твои сложные слова. Они сохраняются в этом браузере.</p>
+<div class="add"><input id="nw" placeholder="Слово" aria-label="Слово"><input id="ne" placeholder="Перевод или заметка" aria-label="Перевод"><button id="na">Добавить</button></div>
+<p>Слов в словаре: <b id="cnt">0</b></p><ul id="dl"></ul><button id="clr" class="ghost">Очистить словарь</button></section>
+
+<section id="ex" class="card"><h2><span class="n">IV</span>Упражнения</h2>
+<div id="chips" class="chips"></div>
+<p class="hint">A, C, D, E считаются выполненными, когда ответишь на все вопросы. Для B и F нажми «Отметить как выполненное».</p>
+
 <h3>A. Соедини слова и значения</h3>
 <p class="hint">Выбери для каждого слова его значение.</p>
 <div id="A"></div>
@@ -77,9 +122,10 @@ select.ok{background:var(--ok);border-color:var(--ok);color:#fff}select.no{backg
 <details><summary>1. Что они делают до начала прогулки?</summary><p>Они узнают безопасный маршрут, предупреждают организатора и покупают воду.</p></details>
 <details><summary>2. Почему карта Анны помогает, а телефон Майи — нет?</summary><p>Бумажная карта доступна без связи, а Майя не скачала карту района.</p></details>
 <details><summary>3. Как трудная дорога меняет выступление Рави?</summary><p>Благодаря знакомству с Анной Рави выступает не один: она поёт под его скрипку.</p></details>
-</section>
+<button class="dn" data-k="B">Отметить как выполненное</button>
 
-<section><h2>Дополнительные упражнения</h2>
+
+
 <h3>C. Верно или неверно?</h3><div id="C"></div>
 <h3>D. Выбери слово</h3><div id="D"></div>
 <h3>E. Грамматика: выбери правильную форму</h3><div id="G"></div>
@@ -90,26 +136,75 @@ select.ok{background:var(--ok);border-color:var(--ok);color:#fff}select.no{backg
 <details><summary>3. Что значат слова Анны «От спешки короткий путь не становится верным»?</summary><p>Самый быстрый путь не всегда правильный. Лучше выбрать верную дорогу, даже если она длиннее.</p></details>
 <details><summary>4. Почему Рави в конце радуется, что всё пошло не по плану?</summary><p>Из-за трудной дороги он познакомился с Анной, и они выступили вместе.</p></details>
 <details><summary>5. А что ты делаешь, если вдруг пропала связь в телефоне?</summary><p>Пример: я пользуюсь бумажной картой или спрашиваю дорогу у людей.</p></details>
+<button class="dn" data-k="F">Отметить как выполненное</button>
+
+
 </section>
 
-<section id="res"><h2>Итоги</h2>
-<p class="hint">Выполни упражнения A, C, D и E, потом нажми кнопку. Упражнение F проверяй сам по примерам.</p>
-<div class="o"><button id="go">Показать итоги</button></div>
-<div id="out"></div></section>
+<section id="final" class="card"><h2><span class="n">V</span>Итог</h2>
+<p>Выполнено упражнений: <b id="pc">0</b> / 6. Выполни все, и получишь билет на фестиваль.</p>
+<div class="o"><button id="go">Показать итоги</button></div><div id="out"></div>
+<div id="stamp" hidden>🎟️ ДОШЛИ ДО ФЕСТИВАЛЯ!<small>Отличная работа! Ты прошёл всю дорогу вместе с Рави.</small></div>
+<button class="ghost" onclick="location.reload()">Начать заново</button></section>
+<footer>🎻 Читаем по-русски · B1 · Долгая дорога на фестиваль 🥾</footer>
 </div>
 <div id="tip" hidden></div>
 <script>
-const tip=document.getElementById('tip');
+const $=id=>document.getElementById(id);
+const tip=$('tip'),KEY='dolgaya-doroga-b1-dict';
+let DICT=[];
+try{DICT=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){DICT=[]}
+const has=ru=>DICT.some(x=>x[0].toLowerCase()===ru.toLowerCase());
+function save(){try{localStorage.setItem(KEY,JSON.stringify(DICT))}catch(e){}}
+function add(ru,en){ru=ru.trim();if(!ru||has(ru))return false;DICT.push([ru,(en||'').trim()]);save();drawD();return true}
+function drawD(){
+  const ul=$('dl');ul.innerHTML='';$('cnt').textContent=DICT.length;
+  if(!DICT.length){const e=document.createElement('li');e.className='em';e.textContent='Пока пусто. Нажми на слово в тексте или добавь своё.';ul.append(e)}
+  DICT.forEach((d,i)=>{
+    const li=document.createElement('li'),b=document.createElement('b'),x=document.createElement('button');
+    b.textContent=d[0];x.textContent='×';x.setAttribute('aria-label','Удалить '+d[0]);
+    x.onclick=()=>{DICT.splice(i,1);save();drawD()};
+    li.append(b,' — '+(d[1]||'…'),x);ul.append(li);
+  });
+}
+$('na').onclick=()=>{if(add($('nw').value,$('ne').value)){$('nw').value='';$('ne').value=''}};
+['nw','ne'].forEach(id=>$(id).addEventListener('keydown',e=>{if(e.key==='Enter')$('na').click()}));
+let ask=false;
+$('clr').onclick=()=>{
+  if(!ask){ask=true;$('clr').textContent='Точно очистить? Нажми ещё раз';setTimeout(()=>{ask=false;$('clr').textContent='Очистить словарь'},4000);return}
+  DICT=[];save();drawD();ask=false;$('clr').textContent='Очистить словарь';
+};
+drawD();
+$('sw').textContent=document.querySelectorAll('.w').length;
 document.addEventListener('click',e=>{
+  if(tip.contains(e.target))return;
   const w=e.target.closest('.w');
   if(!w){tip.hidden=true;return}
   tip.innerHTML='';
   const b=document.createElement('b');b.textContent=w.textContent;
-  tip.append(b,' → '+w.dataset.en);
+  const bt=document.createElement('button');
+  const sync=()=>{bt.textContent=has(w.textContent)?'✓ в словаре':'＋ В словарь'};
+  sync();bt.onclick=()=>{add(w.textContent,w.dataset.en);sync()};
+  tip.append(b,' → '+w.dataset.en,document.createElement('br'),bt);
   tip.hidden=false;
   const r=w.getBoundingClientRect(),W=document.documentElement.clientWidth;
   tip.style.left=Math.max(8,Math.min(r.left+scrollX,W-tip.offsetWidth-8))+'px';
   tip.style.top=(r.bottom+scrollY+8)+'px';
+});
+const GL=[
+['🥾 Тропа и природа',[['тропа','path, trail'],['развилка','fork in the path'],['указатель','signpost'],['ручей','stream'],['холм','hill'],['калитка','small gate'],['башня','tower'],['ферма','farm']]],
+['🚌 Дорога и план',[['объявление','notice'],['ремонт','repair, roadworks'],['маршрут','route'],['расписание','timetable'],['задержка','delay'],['перенести','to postpone']]],
+['🎻 Фестиваль и музыка',[['футляр','instrument case'],['выступление','performance'],['организатор','organizer'],['мелодия','melody'],['площадь','square']]],
+['💭 Чувства и действия',[['тревожиться','to be worried'],['дрожать','to tremble'],['окрепнуть','to grow stronger'],['отказаться','to refuse'],['передумать','to change one’s mind'],['сверить','to compare, to check']]]];
+GL.forEach(([t,ws])=>{
+  const h=document.createElement('h3'),g=document.createElement('div');h.textContent=t;g.className='gg';
+  ws.forEach(([ru,en])=>{
+    const c=document.createElement('div'),b=document.createElement('b'),sp=document.createElement('span'),bt=document.createElement('button');
+    c.className='gc';b.textContent=ru;sp.textContent=en;bt.textContent=has(ru)?'✓':'＋';bt.setAttribute('aria-label','Добавить в словарь: '+ru);
+    bt.onclick=()=>{add(ru,en);bt.textContent='✓'};
+    c.append(b,sp,bt);g.append(c);
+  });
+  $('gl').append(h,g);
 });
 const TF=['Верно','Неверно'];
 const C=[
@@ -202,5 +297,20 @@ document.getElementById('go').onclick=()=>{
   }
   document.getElementById('out').innerHTML=h;
 };
+
+const DONE={B:false,F:false},KS=['A','B','C','D','G','F'],LAB={A:'A',B:'B',C:'C',D:'D',G:'E',F:'F'};
+function isDone(k){if(k==='B'||k==='F')return DONE[k];const it=R.filter(r=>r.g===k);return it.length>0&&it.every(r=>r.ok!==null)}
+function prog(){
+  const box=$('chips');box.innerHTML='';let n=0;
+  KS.forEach(k=>{const d=isDone(k);if(d)n++;const s=document.createElement('span');s.className='chip'+(d?' on':'');s.textContent=LAB[k]+(d?' ✓':'');box.append(s)});
+  $('pc').textContent=n;$('stamp').hidden=n<KS.length;
+}
+document.querySelectorAll('.dn').forEach(b=>b.onclick=()=>{
+  DONE[b.dataset.k]=!DONE[b.dataset.k];
+  b.textContent=DONE[b.dataset.k]?'✓ Выполнено':'Отметить как выполненное';
+  b.classList.toggle('on',DONE[b.dataset.k]);prog();
+});
+['click','change'].forEach(ev=>document.addEventListener(ev,()=>setTimeout(prog,0)));
+prog();
 </script>
 </body></html>
